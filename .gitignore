@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+gateway.log
+.venv/
+
+# 本地文档与测试不纳入仓库
+docs/
+tests/
+
+# workflows 只保留文件夹本身，不纳入具体工作流
+workflows/*
+!workflows/.gitkeep
